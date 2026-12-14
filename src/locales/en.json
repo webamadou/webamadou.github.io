@@ -1,0 +1,103 @@
+{
+  "skip": "Skip to content",
+  "home": "Webamadou, home",
+  "navigation": "Portfolio navigation",
+  "portrait": "Illustrated portrait of Papa Amadou at his desk in Dakar, lit by a reading lamp.",
+  "photo": "Photograph of Papa Amadou A. BA",
+  "location": "Dakar, Senegal",
+  "role": "Senior Laravel / PHP Developer",
+  "intro": "I build web applications, APIs and SaaS platforms for teams in Senegal and around the world.",
+  "explore": "Explore my work",
+  "aboutLink": "About me",
+  "availability": "Available for remote work",
+  "visit": "Visit",
+  "lead": "I’m a Laravel and PHP developer based in Dakar, with over a decade of experience building for the web.",
+  "bio": "I work on the systems behind products, from APIs for the energy sector to tools that help families in Senegal compare schools and banks. Alongside PHP, I work with JavaScript, Vue.js, React and WordPress.",
+  "teams": "I’ve worked remotely with teams in the Netherlands, France, Canada, Benin and Australia.",
+  "education": "Education",
+  "degree": "Professional Licence in Web Development and Administration",
+  "contactIntro": "Available for freelance development and remote consulting.",
+  "top": "Back to top",
+  "work": "Work",
+  "about": "About",
+  "experience": "Experience",
+  "workTitle": {
+    "main": "Selected",
+    "accent": "work"
+  },
+  "aboutTitle": {
+    "main": "About",
+    "accent": "me"
+  },
+  "contactTitle": {
+    "main": "Get in",
+    "accent": "touch"
+  },
+  "language": "Portfolio language",
+  "metaDescription": "Portfolio of Papa Amadou A. BA, a senior Laravel and PHP developer in Dakar building web applications, APIs and SaaS platforms for international teams.",
+  "projects": {
+    "comparek": {
+      "kind": "Comparison platform",
+      "description": "Compare schools, banks and telecom offers across Senegal.",
+      "notes": [
+        "Built the comparison engine and back office for managing offers and criteria across sectors.",
+        "Integrated search optimization, analytics, monitoring and an AI chatbot for user assistance."
+      ],
+      "stack": "Laravel · Livewire · Bootstrap · MySQL · AI integration"
+    },
+    "ndawli": {
+      "kind": "Conversational SaaS",
+      "description": "A chatbot that answers customer questions and qualifies leads.",
+      "notes": [
+        "Built a multi-tenant platform with a knowledge base for each business and an AI fallback.",
+        "Developed conversation management and lead qualification features."
+      ],
+      "stack": "Laravel · Inertia · Vue.js · MySQL · AI integration"
+    },
+    "guidecv": {
+      "kind": "Online CV builder",
+      "description": "A CV builder for job seekers in Senegal, with templates and guidance in French.",
+      "notes": [
+        "Candidates can import an existing CV, edit it and download it in PDF or Word format.",
+        "Barma, the writing assistant, helps tailor a CV and cover letter to a specific job opening."
+      ]
+    }
+  },
+  "jobs": [
+    {
+      "dates": "2019 – Present",
+      "title": "Remote PHP / Laravel Consultant at KYOS Energy Consulting",
+      "detail": "Develop energy SaaS applications with a remote international team, integrate APIs and modernize legacy PHP and CodeIgniter services."
+    },
+    {
+      "dates": "2017 – 2019",
+      "title": "Freelance Web Developer",
+      "detail": "Delivered custom PHP and WordPress applications, taught web programming at GALIMATECH and maintained the Galima Academy website."
+    },
+    {
+      "dates": "2016 – 2017",
+      "title": "Junior Web Programmer · Africa24 Network Agency",
+      "detail": "Helped build an events application in Silex, rebuilt the front end of africa24.com and managed the channel’s media server."
+    },
+    {
+      "dates": "2015 – 2016",
+      "title": "PHP Developer · TRACOM-INT",
+      "detail": "Built a custom WordPress theme and redesigned the GIM-Online payment gateway interface."
+    },
+    {
+      "dates": "2014 – 2018",
+      "title": "Co-founder · Elmadeal.com",
+      "detail": "Created and managed a booking platform for beauty salons and spas in Dakar."
+    },
+    {
+      "dates": "2013 – 2014",
+      "title": "PHP Developer · SUNTELECOM",
+      "detail": "Built an internal order management application for Nestlé Senegal and contributed to a real estate management application."
+    },
+    {
+      "dates": "2012 – 2013",
+      "title": "Front-end Developer Intern",
+      "detail": "Converted PSD designs to HTML and CSS, built a custom WordPress theme and developed the front end of on-umami.com in Ruby on Rails."
+    }
+  ]
+}

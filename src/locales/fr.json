@@ -1,0 +1,103 @@
+{
+  "skip": "Aller au contenu",
+  "home": "Webamadou, accueil",
+  "navigation": "Navigation du portfolio",
+  "portrait": "Portrait illustré de Papa Amadou à son bureau à Dakar, à la lumière d’une lampe.",
+  "photo": "Photographie de Papa Amadou A. BA",
+  "location": "Dakar, Sénégal",
+  "role": "Développeur senior Laravel / PHP",
+  "intro": "Je développe des applications web, des API et des plateformes SaaS pour des équipes au Sénégal et à l’international.",
+  "explore": "Voir mes projets",
+  "aboutLink": "À propos",
+  "availability": "Disponible à distance",
+  "visit": "Découvrir",
+  "lead": "Je suis développeur Laravel et PHP à Dakar. Cela fait plus de dix ans que je développe des applications web.",
+  "bio": "Je conçois aussi bien des API pour le secteur de l’énergie que des outils qui aident les familles au Sénégal à comparer les écoles et les banques. En plus de PHP, je travaille avec JavaScript, Vue.js, React et WordPress.",
+  "teams": "J’ai collaboré à distance avec des équipes aux Pays-Bas, en France, au Canada, au Bénin et en Australie.",
+  "education": "Formation",
+  "degree": "Licence professionnelle en développement et administration web",
+  "contactIntro": "Je suis disponible pour des missions de développement en freelance et de conseil à distance.",
+  "top": "Haut de page",
+  "work": "Projets",
+  "about": "À propos",
+  "experience": "Parcours",
+  "workTitle": {
+    "main": "Projets",
+    "accent": "choisis"
+  },
+  "aboutTitle": {
+    "main": "À propos",
+    "accent": "de moi"
+  },
+  "contactTitle": {
+    "main": "Me",
+    "accent": "contacter"
+  },
+  "language": "Langue du portfolio",
+  "metaDescription": "Portfolio de Papa Amadou A. BA, développeur senior Laravel et PHP basé à Dakar. Applications web, API et plateformes SaaS pour des équipes au Sénégal et à l’international.",
+  "projects": {
+    "comparek": {
+      "kind": "Comparateur",
+      "description": "Comparer les écoles, les banques et les offres télécoms au Sénégal.",
+      "notes": [
+        "J’ai développé le moteur de comparaison et l’interface qui permet de gérer les offres et les critères propres à chaque secteur.",
+        "J’ai intégré des outils de référencement, de mesure d’audience et de suivi technique, ainsi qu’un assistant IA pour les visiteurs."
+      ],
+      "stack": "Laravel · Livewire · Bootstrap · MySQL · Intégration IA"
+    },
+    "ndawli": {
+      "kind": "Assistant conversationnel",
+      "description": "Un chatbot qui répond aux questions des clients et qualifie les prospects.",
+      "notes": [
+        "J’ai conçu une plateforme SaaS où chaque entreprise dispose de sa propre base de connaissances. Une IA prend le relais si cette base ne contient pas la réponse.",
+        "J’ai développé les outils de gestion des conversations et de qualification des prospects."
+      ],
+      "stack": "Laravel · Inertia · Vue.js · MySQL · Intégration IA"
+    },
+    "guidecv": {
+      "kind": "Création de CV en ligne",
+      "description": "Un outil pour créer son CV au Sénégal, avec des modèles et des conseils en français.",
+      "notes": [
+        "Les candidats peuvent importer leur CV, le modifier et le télécharger au format PDF ou Word.",
+        "Barma, l’assistant de rédaction, aide à adapter le CV et la lettre de motivation à une offre d’emploi."
+      ]
+    }
+  },
+  "jobs": [
+    {
+      "dates": "Depuis 2019",
+      "title": "Consultant PHP / Laravel à distance chez KYOS Energy Consulting",
+      "detail": "Au sein d’une équipe internationale, je développe des applications SaaS pour le secteur de l’énergie, j’intègre des API et je modernise des services PHP et CodeIgniter."
+    },
+    {
+      "dates": "2017 – 2019",
+      "title": "Développeur web freelance",
+      "detail": "J’ai livré des applications PHP et WordPress sur mesure, enseigné la programmation web chez GALIMATECH et assuré la maintenance du site de Galima Academy."
+    },
+    {
+      "dates": "2016 – 2017",
+      "title": "Développeur web junior · Africa24 Network Agency",
+      "detail": "J’ai participé au développement d’une application de gestion d’événements avec Silex, refait l’interface d’africa24.com et administré le serveur média de la chaîne."
+    },
+    {
+      "dates": "2015 – 2016",
+      "title": "Développeur PHP · TRACOM-INT",
+      "detail": "J’ai créé un thème WordPress sur mesure et repensé l’interface de la passerelle de paiement GIM-Online."
+    },
+    {
+      "dates": "2014 – 2018",
+      "title": "Cofondateur · Elmadeal.com",
+      "detail": "J’ai créé et géré une plateforme de réservation pour les salons de beauté et les spas de Dakar."
+    },
+    {
+      "dates": "2013 – 2014",
+      "title": "Développeur PHP · SUNTELECOM",
+      "detail": "J’ai développé un outil interne de gestion des commandes pour Nestlé Sénégal et contribué à une application de gestion immobilière."
+    },
+    {
+      "dates": "2012 – 2013",
+      "title": "Stagiaire en développement front-end",
+      "detail": "J’ai intégré des maquettes PSD en HTML et CSS, créé un thème WordPress sur mesure et développé l’interface d’on-umami.com avec Ruby on Rails."
+    }
+  ]
+}
