@@ -12,7 +12,7 @@
   "availability": "Disponible à distance",
   "visit": "Découvrir",
   "lead": "Je suis développeur Laravel et PHP à Dakar. Cela fait plus de dix ans que je développe des applications web.",
-  "bio": "Je conçois aussi bien des API pour le secteur de l’énergie que des outils qui aident les familles au Sénégal à comparer les écoles et les banques. En plus de PHP, je travaille avec JavaScript, Vue.js, React et WordPress.",
+  "bio": "Je travaille sur des API et des applications web. Avec Comparek, j’aide les familles au Sénégal à comparer les écoles et les banques. En plus de PHP, je travaille avec JavaScript, Vue.js, React et WordPress.",
   "teams": "J’ai collaboré à distance avec des équipes aux Pays-Bas, en France, au Canada, au Bénin et en Australie.",
   "education": "Formation",
   "degree": "Licence professionnelle en développement et administration web",
@@ -66,13 +66,13 @@
   "jobs": [
     {
       "dates": "Depuis 2019",
-      "title": "Consultant PHP / Laravel à distance chez KYOS Energy Consulting",
-      "detail": "J’ai participé au développement de la plateforme SaaS de KYOS pour le secteur de l’énergie, notamment à l’intégration d’API. À l’origine, la plateforme utilisait CodeIgniter. Nous sommes passés à Laravel il y a plusieurs années."
+      "title": "Consultant à distance chez KYOS Energy Consulting",
+      "detail": "Je fais partie de l’équipe PHP de KYOS."
     },
     {
       "dates": "2017 – 2019",
-      "title": "Développeur web freelance",
-      "detail": "J’ai participé au développement d’applications sur mesure en PHP et WordPress. J’ai aussi enseigné la programmation web chez GALIMATECH et assuré la maintenance du site de Galima Academy."
+      "title": "Développeur web freelance et formateur",
+      "detail": "Chez GALIMATECH, j’étais le formateur principal en initiation à la programmation. J’ai formé deux groupes, l’un composé d’étudiants et l’autre de professionnels, aux outils de base de la programmation et à Laravel. En parallèle, j’ai contribué à des applications PHP et WordPress sur mesure et assuré la maintenance du site de Galima Academy."
     },
     {
       "dates": "2016 – 2017",

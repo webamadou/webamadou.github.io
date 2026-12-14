@@ -12,7 +12,7 @@
   "availability": "Available for remote work",
   "visit": "Visit",
   "lead": "I’m a Laravel and PHP developer based in Dakar, with over a decade of experience building for the web.",
-  "bio": "I work on the systems behind products, from APIs for the energy sector to tools that help families in Senegal compare schools and banks. Alongside PHP, I work with JavaScript, Vue.js, React and WordPress.",
+  "bio": "I work on APIs and web applications. Through Comparek, I help families in Senegal compare schools and banks. Alongside PHP, I work with JavaScript, Vue.js, React and WordPress.",
   "teams": "I’ve worked remotely with teams in the Netherlands, France, Canada, Benin and Australia.",
   "education": "Education",
   "degree": "Professional Licence in Web Development and Administration",
@@ -66,13 +66,13 @@
   "jobs": [
     {
       "dates": "2019 – Present",
-      "title": "Remote PHP / Laravel Consultant at KYOS Energy Consulting",
-      "detail": "I’ve contributed to the development of KYOS’s SaaS platform for the energy sector, including API integrations. The platform originally ran on CodeIgniter. Our team switched to Laravel several years ago."
+      "title": "Remote Consultant at KYOS Energy Consulting",
+      "detail": "I’m part of the PHP team at KYOS."
     },
     {
       "dates": "2017 – 2019",
-      "title": "Freelance Web Developer",
-      "detail": "I helped build custom PHP and WordPress applications. I also taught web programming at GALIMATECH and maintained the Galima Academy website."
+      "title": "Freelance Web Developer and Instructor",
+      "detail": "At GALIMATECH, I was the lead instructor for introductory programming. I taught two groups, one of students and one of professionals, how to use basic programming tools and work with Laravel. I also contributed to custom PHP and WordPress applications and maintained the Galima Academy website."
     },
     {
       "dates": "2016 – 2017",
