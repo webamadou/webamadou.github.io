@@ -67,37 +67,37 @@
     {
       "dates": "Depuis 2019",
       "title": "Consultant PHP / Laravel à distance chez KYOS Energy Consulting",
-      "detail": "Au sein d’une équipe internationale, je développe des applications SaaS pour le secteur de l’énergie, j’intègre des API et je modernise des services PHP et CodeIgniter."
+      "detail": "J’ai participé au développement de la plateforme SaaS de KYOS pour le secteur de l’énergie, notamment à l’intégration d’API. À l’origine, la plateforme utilisait CodeIgniter. Nous sommes passés à Laravel il y a plusieurs années."
     },
     {
       "dates": "2017 – 2019",
       "title": "Développeur web freelance",
-      "detail": "J’ai livré des applications PHP et WordPress sur mesure, enseigné la programmation web chez GALIMATECH et assuré la maintenance du site de Galima Academy."
+      "detail": "J’ai participé au développement d’applications sur mesure en PHP et WordPress. J’ai aussi enseigné la programmation web chez GALIMATECH et assuré la maintenance du site de Galima Academy."
     },
     {
       "dates": "2016 – 2017",
       "title": "Développeur web junior · Africa24 Network Agency",
-      "detail": "J’ai participé au développement d’une application de gestion d’événements avec Silex, refait l’interface d’africa24.com et administré le serveur média de la chaîne."
+      "detail": "J’ai participé au développement d’une application de gestion d’événements avec Silex et à la refonte de l’interface d’africa24.com. J’ai aussi administré le serveur média de la chaîne."
     },
     {
       "dates": "2015 – 2016",
       "title": "Développeur PHP · TRACOM-INT",
-      "detail": "J’ai créé un thème WordPress sur mesure et repensé l’interface de la passerelle de paiement GIM-Online."
+      "detail": "J’ai contribué à la création d’un thème WordPress sur mesure et à la refonte de l’interface de la passerelle de paiement GIM-Online."
     },
     {
       "dates": "2014 – 2018",
       "title": "Cofondateur · Elmadeal.com",
-      "detail": "J’ai créé et géré une plateforme de réservation pour les salons de beauté et les spas de Dakar."
+      "detail": "En tant que cofondateur, j’ai participé à la création et à la gestion d’une plateforme de réservation pour les salons de beauté et les spas de Dakar."
     },
     {
       "dates": "2013 – 2014",
       "title": "Développeur PHP · SUNTELECOM",
-      "detail": "J’ai développé un outil interne de gestion des commandes pour Nestlé Sénégal et contribué à une application de gestion immobilière."
+      "detail": "J’ai participé au développement d’un outil interne de gestion des commandes pour Nestlé Sénégal, ainsi qu’à celui d’une application de gestion immobilière."
     },
     {
       "dates": "2012 – 2013",
       "title": "Stagiaire en développement front-end",
-      "detail": "J’ai intégré des maquettes PSD en HTML et CSS, créé un thème WordPress sur mesure et développé l’interface d’on-umami.com avec Ruby on Rails."
+      "detail": "J’ai intégré des maquettes PSD en HTML et CSS. J’ai aussi contribué à la création d’un thème WordPress sur mesure et au développement de l’interface d’on-umami.com avec Ruby on Rails."
     }
   ]
 }

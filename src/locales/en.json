@@ -67,37 +67,37 @@
     {
       "dates": "2019 – Present",
       "title": "Remote PHP / Laravel Consultant at KYOS Energy Consulting",
-      "detail": "Develop energy SaaS applications with a remote international team, integrate APIs and modernize legacy PHP and CodeIgniter services."
+      "detail": "I’ve contributed to the development of KYOS’s SaaS platform for the energy sector, including API integrations. The platform originally ran on CodeIgniter. Our team switched to Laravel several years ago."
     },
     {
       "dates": "2017 – 2019",
       "title": "Freelance Web Developer",
-      "detail": "Delivered custom PHP and WordPress applications, taught web programming at GALIMATECH and maintained the Galima Academy website."
+      "detail": "I helped build custom PHP and WordPress applications. I also taught web programming at GALIMATECH and maintained the Galima Academy website."
     },
     {
       "dates": "2016 – 2017",
       "title": "Junior Web Programmer · Africa24 Network Agency",
-      "detail": "Helped build an events application in Silex, rebuilt the front end of africa24.com and managed the channel’s media server."
+      "detail": "I helped build an event management application with Silex and contributed to the redesign of africa24.com. I also managed the channel’s media server."
     },
     {
       "dates": "2015 – 2016",
       "title": "PHP Developer · TRACOM-INT",
-      "detail": "Built a custom WordPress theme and redesigned the GIM-Online payment gateway interface."
+      "detail": "I helped create a custom WordPress theme and contributed to the redesign of the GIM-Online payment gateway interface."
     },
     {
       "dates": "2014 – 2018",
       "title": "Co-founder · Elmadeal.com",
-      "detail": "Created and managed a booking platform for beauty salons and spas in Dakar."
+      "detail": "As a co-founder, I helped create and manage a booking platform for beauty salons and spas in Dakar."
     },
     {
       "dates": "2013 – 2014",
       "title": "PHP Developer · SUNTELECOM",
-      "detail": "Built an internal order management application for Nestlé Senegal and contributed to a real estate management application."
+      "detail": "I helped develop an internal order management tool for Nestlé Senegal and a real estate management application."
     },
     {
       "dates": "2012 – 2013",
       "title": "Front-end Developer Intern",
-      "detail": "Converted PSD designs to HTML and CSS, built a custom WordPress theme and developed the front end of on-umami.com in Ruby on Rails."
+      "detail": "I converted PSD designs to HTML and CSS. I also helped build a custom WordPress theme and worked on the front end of on-umami.com in Ruby on Rails."
     }
   ]
 }
