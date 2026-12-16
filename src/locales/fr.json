@@ -61,6 +61,14 @@
         "Les candidats peuvent importer leur CV, le modifier et le télécharger au format PDF ou Word.",
         "Barma, l’assistant de rédaction, aide à adapter le CV et la lettre de motivation à une offre d’emploi."
       ]
+    },
+    "immoplus": {
+      "kind": "Immobilier",
+      "description": "Le site d’un réseau d’agences immobilières à Dakar.",
+      "notes": [
+        "Les visiteurs peuvent chercher un bien à louer ou à acheter, demander une estimation et créer une alerte.",
+        "Le site présente aussi les agences et donne accès à un compte et à un espace client."
+      ]
     }
   },
   "jobs": [

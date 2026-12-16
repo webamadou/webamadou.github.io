@@ -121,6 +121,7 @@ const projectIndex = [
   { name: 'Comparek', mark: 'Ck', cover: 'comparek', url: 'https://comparek.sn/' },
   { name: 'Ndawli', mark: 'N', cover: 'ndawli' },
   { name: 'GuideCV', mark: 'G', cover: 'guidecv', url: 'https://guidecv.com/' },
+  { name: 'Immoplus Sablux', mark: 'Is', cover: 'immoplus', url: 'https://immoplussablux.com/' },
 ]
 
 function initialLanguage() {

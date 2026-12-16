@@ -61,6 +61,14 @@
         "Candidates can import an existing CV, edit it and download it in PDF or Word format.",
         "Barma, the writing assistant, helps tailor a CV and cover letter to a specific job opening."
       ]
+    },
+    "immoplus": {
+      "kind": "Real estate",
+      "description": "The website of a real estate agency network in Dakar.",
+      "notes": [
+        "Visitors can search for properties to rent or buy, request a valuation and set up an alert.",
+        "The site also presents the agencies and gives access to an account and a client area."
+      ]
     }
   },
   "jobs": [

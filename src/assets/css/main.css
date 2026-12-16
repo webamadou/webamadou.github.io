@@ -76,6 +76,7 @@ summary::-webkit-details-marker { display: none; }
 .comparek::after { width: 75%; height: 145%; border: 1px solid #ba8166; border-radius: 50%; transform: rotate(-30deg) translateX(-25%); }
 .ndawli { background: #63563e; }
 .guidecv { background: #354b41; }
+.immoplus { background: #3b4658; }
 .guidecv::before { inset: 9% 21%; border: 1px solid #8c9b87; transform: rotate(-9deg); }
 .project-link { color: #783c30; text-decoration: underline; text-underline-offset: .2em; }
 .ndawli::before { inset: 10% -20%; border: 1px solid #a79a7c; transform: rotate(14deg); }
